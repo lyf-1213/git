@@ -1,0 +1,2 @@
+[permissions]
+allow = ["Bash(git init:*)", "Edit", "Bash(git add:*)", "Bash(git commit:*)", "Bash(git remote:*)", "Bash(git push:*)", "Bash(ssh -T git@github.com 2>&1)", "Bash(pip install pytesseract 2>&1 | Select-String -Last 3 \"Successfully|ERROR|error\")", "Bash(pip install pytesseract 2>&1)"]
